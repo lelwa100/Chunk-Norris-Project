@@ -31,8 +31,8 @@ body {
   
   /* Buttons */
   button {
-	background-color: #118a0f;
-	color: white;
+	background-color: #b61dae;
+	color: rgb(196, 196, 196);
 	border: none;
 	padding: 10px 20px;
 	margin-top: 10px;
@@ -45,7 +45,7 @@ body {
 	background-color: #07d441;
 	cursor: pointer;
 	transform: scale(1.05);
-	box-shadow: 0 4px 15px rgba(134, 158, 206, 0.4);
+	box-shadow: 0 4px 15px rgba(3, 3, 3, 0.4);
   }
   
   /* Image styling */
