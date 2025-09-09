@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="chuck.js" defer></script>
+    <title>Chuck Norris Well Wishes Card</title>
+  </head>
+  <body>
+    <h1>Welcome back to <span id="user-name"> Chunk Norris Profile</span></h1>
+
+    <div id="container">
+      <label for="category">Select your category</label>
+      <select name="category" id="category" disabled></select>
+
+      <button id="fetch-joke">Get a new category joke! </button>
+
+      <h3 id="title">Well Wishing you nice Monday!</h3>
+
+      <div class="card">
+        <img
+          src="https://www.usmagazine.com/wp-content/uploads/2023/03/Chuck-Norris-Through-the-Years-Feature.jpg?quality=86&strip=all"
+          alt="Chuck Norris"
+          class="chuck-img"
+        />
+      </div>
+
+      <p id="display-joke">
+        A Chuck Norris movie will touch your heart. Then it will rip it out of
+        your chest!
+      </p>
+
+      <!-- Logout Button in its own centered container -->
+      <div class="logout-container">
+        <button id="logout" onclick="handleLogout()">Logout</button>
+      </div>
+    </div>
+  </body>
+</html>
